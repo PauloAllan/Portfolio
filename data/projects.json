@@ -10,7 +10,7 @@
   },
   {
     "id": "02",
-    "name": "Dashboard Power BI",
+    "name": "Dashboard Executivo: Monitoramento de KPIs Logísticos",
     "description": "Dashboard desenvolvido no Power BI para gestão de performance e inteligência logística. A solução centraliza dados de passagem de turno, monitoramento de frotas e cumprimento de horários, transformando registros operacionais em indicadores executivos dinâmicos para apoiar a tomada de decisão da liderança.",
     "technologies": ["Power BI", "DAX", "Power Query", "ETL", "KPIs", "Data Visualization", "Análise de Dados"],
     "github": "https://github.com/PauloAllan",
