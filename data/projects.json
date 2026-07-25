@@ -1,0 +1,4 @@
+[
+  {"id": "01", "name": "Pipeline de Controle Operacional", "description": "Pipeline local em Python e PostgreSQL para automatizar a consulta de dados operacionais, reduzir tarefas manuais e gerar visões de desempenho e segurança de frotas.", "technologies": ["Python", "PostgreSQL", "Excel"], "github": "https://github.com/PauloAllan", "demo": "#", "image": "assets/projetos/automacao.svg"},
+  {"id": "02", "name": "Dashboard Operacional Fim a Fim", "description": "Modelagem de dados relacionais e transformação de bases brutas com Power Query para criar painéis analíticos de alta usabilidade no Power BI.", "technologies": ["Power BI", "DAX", "Power Query"], "github": "https://github.com/PauloAllan", "demo": "#", "image": "assets/projetos/dashboard.svg"}
+]

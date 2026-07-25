@@ -1,0 +1,11 @@
+[
+  {"name": "Python", "icon": "https://cdn.simpleicons.org/python/3776AB", "description": "Pipelines, automação e análise de dados."},
+  {"name": "Power BI", "icon": "assets/icons/power-bi.svg", "description": "Dashboards e KPIs para decisão."},
+  {"name": "SQL", "icon": "https://cdn.simpleicons.org/mysql/4479A1", "description": "Consultas, análises e cruzamento de dados."},
+  {"name": "PostgreSQL", "icon": "https://cdn.simpleicons.org/postgresql/4169E1", "description": "Bases para pipelines de dados locais."},
+  {"name": "MySQL", "icon": "https://cdn.simpleicons.org/mysql/4479A1", "description": "Banco de dados relacional."},
+  {"name": "Power Query", "icon": "assets/icons/power-query.svg", "description": "Tratamento de bases e modelagem."},
+  {"name": "DAX", "icon": "assets/icons/dax.svg", "description": "Métricas e indicadores de performance."},
+  {"name": "Excel", "icon": "assets/icons/excel.svg", "description": "Visões dinâmicas para operações."},
+  {"name": "ETL", "icon": "https://cdn.simpleicons.org/apacheairflow/017CEE", "description": "Integração e transformação de dados."}
+]
