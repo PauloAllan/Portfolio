@@ -40,7 +40,7 @@ stat_grid([
     ("50%", "Redução em processo diário"),
     ("+10h", "Liberadas por semana"),
     ("2", "Projetos de dados no portfólio"),
-    ("6", "Certificações relevantes"),
+    ("5", "Certificações relevantes"),
 ])
 st.markdown("</section>", unsafe_allow_html=True)
 
