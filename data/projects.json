@@ -1,4 +1,20 @@
 [
-  {"id": "01", "name": "Pipeline de Controle Operacional", "description": "Pipeline local em Python e PostgreSQL para automatizar a consulta de dados operacionais, reduzir tarefas manuais e gerar visões de desempenho e segurança de frotas.", "technologies": ["Python", "PostgreSQL", "Excel"], "github": "https://github.com/PauloAllan", "demo": "#", "image": "assets/projetos/automacao.svg"},
-  {"id": "02", "name": "Dashboard Operacional Fim a Fim", "description": "Modelagem de dados relacionais e transformação de bases brutas com Power Query para criar painéis analíticos de alta usabilidade no Power BI.", "technologies": ["Power BI", "DAX", "Power Query"], "github": "https://github.com/PauloAllan", "demo": "#", "image": "assets/projetos/dashboard.svg"}
+  {
+    "id": "01",
+    "name": "Risk Control Dashboard",
+    "description": "Dashboard desenvolvido em Python e Streamlit para gestão de risco operacional logístico. A solução centraliza registros de escoltas veiculares e transforma dados operacionais em indicadores estratégicos, permitindo análise de exposição ao risco, acompanhamento de KPIs e apoio à tomada de decisão baseada em dados.",
+    "technologies": ["Python", "Streamlit", "Pandas", "Plotly", "SQL", "ETL", "KPIs", "Data Visualization"],
+    "github": "https://github.com/PauloAllan/Risk-Control-Dashboard",
+    "demo": "https://risk-control-dashboard.streamlit.app/",
+    "image": "assets/projetos/escoltas.svg"
+  },
+  {
+    "id": "02",
+    "name": "Dashboard Power BI",
+    "description": "Dashboard desenvolvido no Power BI para gestão de performance e inteligência logística. A solução centraliza dados de passagem de turno, monitoramento de frotas e cumprimento de horários, transformando registros operacionais em indicadores executivos dinâmicos para apoiar a tomada de decisão da liderança.",
+    "technologies": ["Power BI", "DAX", "Power Query", "ETL", "KPIs", "Data Visualization", "Análise de Dados"],
+    "github": "https://github.com/PauloAllan",
+    "demo": "dashboard",
+    "image": "assets/projetos/dashboard.svg"
+  }
 ]
