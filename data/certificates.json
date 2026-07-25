@@ -1,6 +1,6 @@
 [
   {"name": "Inteligência Artificial e Produtividade", "institution": "Google", "year": "Certificação", "image": "assets/certificados/googleia.jpg", "url": "https://coursera.org/verify/O9SG8N63YCQF"},
-  {"name": "Introdução à Cibersegurança", "institution": "Cisco Academy", "year": "Certificação", "image": "assets/certificados/cybersegurança.jpg"},
+  {"name": "Introdução à Cibersegurança", "institution": "Cisco Academy", "year": "Certificação", "image": "assets/certificados/cybersegurança.jpg", "url": "https://www.credly.com/badges/59590175-052d-44fb-abf8-d123991dfc61"},
   {"name": "Tecnico Em Informática", "institution": "Senac RJ", "year": "Diploma", "image": "assets/certificados/Tecnico.jpg", "url": "https://assinador.somosb4.com.br/validate/LEFCCDWZKTFTEF5H2NP6"},
   {"name": "Excel Avançado", "institution": "Senac RJ", "year": "Certificação", "image": "assets/certificados/excel.png"},
   {"name": "O Profissional do Futuro - Pilares De Gestão de Carreira", "institution": "Senac RJ", "year": "Certificação", "image": "assets/certificados/gestaocarreira.jpg"}
